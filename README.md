@@ -22,7 +22,7 @@ Full stack developer, based in Paris (France) currently training at Wild Code Sc
 
 
 # Goals
-Looking for an apprenticeship or a first position as a **Full Stack Web Developer** — available from now.
+Looking for an apprenticeship or a first position as a **A.I Developer** — available from now.
 
 <!-- 
 # Stats
