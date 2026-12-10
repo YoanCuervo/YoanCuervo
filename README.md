@@ -1,5 +1,5 @@
 # Hello_World!
-Full stack web developer, based in Paris (France) currently training at Wild Code School.<br>I come from Film production, as 1st AD, where you learn fast that nothing ships without clear communication, solid organization, and the ability to stay calm when things break.<br>I traded callsheets for code, but kept the deadlines.<br>
+Full stack developer, based in Paris (France) currently training at Wild Code School.<br>I come from Film production, as 1st AD, where you learn fast that nothing ships without clear communication, solid organization, and the ability to stay calm when things break.<br>I traded callsheets for code, but kept the deadlines.<br>
 
 
 # Tech_Stack
